@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d18">
+  <meta name="description" content="Sebuah kejutan kecil untuk Lala, dari Alfi.">
+  <title>Untuk Lala ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <nav class="nav">
+    <a class="brand" href="#home">a little thing <span>♡</span></a>
+    <a class="nav-link" href="#letter">a note for you</a>
+  </nav>
+
+  <main>
+    <section class="section letter-section" id="letter">
+      <div class="section-kicker">01 / A LITTLE REMINDER</div>
+      <div class="letter-card">
+        <div class="letter-top"><span>a small letter</span><span>♡</span></div>
+        <h2>Untuk kamu,<br><em>yang selalu punya tempat.</em></h2>
+        <div class="letter-body">
+          <p>Hai, Lala.</p>
+          <p>Aku tahu ini bukan hari ulang tahunmu, bukan juga anniversary kita. Nggak ada perayaan apa-apa hari ini. Tapi aku kepikiran satu hal: kenapa harus menunggu hari spesial untuk bikin orang yang kita sayang merasa spesial?</p>
+          <p>Jadi, ini aku. Dengan cara sederhana, mau bilang kalau kehadiranmu itu berarti. Terima kasih sudah jadi kamu—dengan cerita, tawa, tingkah lucu, dan hal-hal kecil yang mungkin bahkan nggak kamu sadari.</p>
+          <p>Kalau hari ini terasa berat, semoga halaman kecil ini bisa jadi jeda yang menyenangkan. Kalau hari ini menyenangkan, semoga aku bisa menambah satu alasan lagi untuk tersenyum.</p>
+          <p class="sign">With all my heart,<br><strong>Alfi ♡</strong></p>
+        </div>
+        <span class="letter-stamp">FOR LALA<br>ALWAYS</span>
+      </div>
+    </section>
+
+    <section class="section reasons-section">
+      <div class="section-kicker">02 / JUST BECAUSE</div>
+      <h2 class="section-title">Hal-hal kecil tentang<br><em>kamu yang aku suka.</em></h2>
+      <p class="muted">Bukan daftar yang lengkap. Bisa jadi aku akan menemukan alasan baru setiap hari.</p>
+      <div class="reasons-grid">
+        <article class="reason-card"><span>01</span><div class="reason-icon">☾</div><h3>Caramu jadi diri sendiri</h3><p>Nggak harus jadi siapa-siapa. Jadi Lala aja sudah cukup.</p></article>
+        <article class="reason-card"><span>02</span><div class="reason-icon">✿</div><h3>Tawamu</h3><p>Hal sederhana yang entah bagaimana bisa bikin hariku lebih cerah.</p></article>
+        <article class="reason-card"><span>03</span><div class="reason-icon">♡</div><h3>Kehadiranmu</h3><p>Bahkan obrolan biasa terasa lebih menyenangkan kalau ada kamu.</p></article>
+      </div>
+    </section>
+
+    <section class="section photo-section">
+      <div class="section-kicker">03 / OUR LITTLE CORNER</div>
+      <h2 class="section-title">Simpan senyumnya,<br><em>ulang lagi bahagianya.</em></h2>
+      <p class="muted">Tempat kecil untuk foto-foto favorit kalian. Ganti gambar contoh ini dengan kenangan kalian sendiri.</p>
+      <div class="photo-grid">
+        <div class="photo-tile photo-large"><img src="assets/photos/foto-1.jpg" alt="Foto kenangan 1" onerror="this.style.display='none'"><span>your favorite memory</span></div>
+        <div class="photo-tile"><img src="assets/photos/foto-2.jpg" alt="Foto kenangan 2" onerror="this.style.display='none'"><span>that lovely day</span></div>
+        <div class="photo-tile"><img src="assets/photos/foto-3.jpg" alt="Foto kenangan 3" onerror="this.style.display='none'"><span>just us</span></div>
+      </div>
+      <p class="photo-hint">♡ Masukkan foto kalian ke folder <code>assets/photos</code> dengan nama foto-1.jpg, foto-2.jpg, dan foto-3.jpg.</p>
+    </section>
+
+    <section class="section surprise-section">
+      <div class="section-kicker">04 / ONE MORE THING</div>
+      <div class="surprise-box">
+        <div class="tiny-stars">✦　✧　♡　✧</div>
+        <h2>Katanya ada<br><em>kejutan kecil?</em></h2>
+        <p>Ada satu pesan lagi yang sengaja aku sembunyikan di sini.</p>
+        <button class="primary-button" id="surpriseButton">Buka kejutanmu ♡</button>
+        <div class="hidden-message" id="hiddenMessage" aria-live="polite">
+          <span class="big-heart">♥</span>
+          <h3>Kalau kamu lupa hari ini…</h3>
+          <p>kamu disayang. Kamu berharga. Dan ada seseorang yang bersyukur bisa mengenal kamu.</p>
+          <strong>— Alfi</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>made for Lala, on an ordinary day.</span><span>♡ &nbsp; Alfi</span></footer>
+  <button class="music-toggle" id="musicToggle" aria-label="Putar musik" title="Musik">♫ <span id="musicLabel">music</span></button>
+  <audio id="bgMusic" loop preload="none"></audio>
+  <script src="js/main.js"></script>
+</body>
+</html>
